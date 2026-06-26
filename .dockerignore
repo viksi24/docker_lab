@@ -1,0 +1,6 @@
+.git
+.DS_Store
+laravel/vendor
+laravel/node_modules
+laravel/.env
+.deploy/*/.env
